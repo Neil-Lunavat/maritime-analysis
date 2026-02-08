@@ -1,0 +1,6 @@
+venv/
+screenshots/
+voice/
+*.db
+*.csv
+*.json
