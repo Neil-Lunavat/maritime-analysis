@@ -1,0 +1,9 @@
+pandas
+sqlalchemy
+curl_cffi
+pytz
+sqlite-utils
+matplotlib
+seaborn
+numpy
+scipy
